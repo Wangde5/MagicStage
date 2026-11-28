@@ -6,6 +6,15 @@
         <description>MagicStage 更新</description>
         <language>zh</language>
         <item>
+            <title>2.2.1</title>
+            <pubDate>Sat, 28 Nov 2026 21:40:49 +0800</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MagicStage 2.2.1</h2><ul><li>文件抽屉加入磨砂文件夹预览，显示其中的真实文件缩略图，并在重新读取目录时刷新已变化的预览。</li><li>优化抽屉工具栏、目录切换动画和缩略图缓存。</li><li>macOS 27 的 Dock 窗口预览可调玻璃样式、折射和背景模糊。</li></ul>]]></description>
+            <enclosure url="https://wangde5.github.io/MagicStage/MagicStage-2.2.1.zip" length="6513143" type="application/octet-stream" sparkle:edSignature="tDpzXZq8EjIUFdWQh1st09n8YdxpMwPRioeuvdJbi3p9CkE32+SZVQd6+nBsZkK7Qh9F8fUDoiaGUEGvK6N+AA=="/>
+        </item>
+        <item>
             <title>2.2</title>
             <pubDate>Sat, 05 Sep 2026 00:25:30 +0800</pubDate>
             <sparkle:version>11</sparkle:version>
