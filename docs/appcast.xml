@@ -6,6 +6,15 @@
         <description>MagicStage 更新</description>
         <language>zh</language>
         <item>
+            <title>2.2.2</title>
+            <pubDate>Sun, 27 Dec 2026 18:17:12 +0800</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>MagicStage 2.2.2</h2><ul><li>文件抽屉采用系统磨砂背景，底部路径栏保留液态玻璃，从上角呼出时与菜单栏留出间距。</li><li>减少滚动和打开文件夹时的重复加载，修复多选拖拽时可能崩溃的问题。</li><li>改进文件撤销和重做，撤销拷贝时将副本移入废纸篓，避免误删同名替换项目。</li><li>减少切换桌面或退出全屏时对 Dock 点击的误拦截，防止预览误关同名窗口。</li></ul>]]></description>
+            <enclosure url="https://wangde5.github.io/MagicStage/MagicStage-2.2.2.zip" length="6462985" type="application/octet-stream" sparkle:edSignature="jqfh3ZOTVRIkqM5o0tgUYn/E/DMKu6H353uHVZWW4j/OSkFWKlmNYEaHZ9rXgNV3sUw9dygMlwl5WukCh8IrBQ=="/>
+        </item>
+        <item>
             <title>2.2.1</title>
             <pubDate>Sat, 28 Nov 2026 21:40:49 +0800</pubDate>
             <sparkle:version>12</sparkle:version>
